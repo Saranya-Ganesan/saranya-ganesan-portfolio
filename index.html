@@ -65,12 +65,13 @@
             </a>
 
             <!-- Desktop Nav -->
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600 dark:text-slate-300">
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-600 dark:text-slate-300">
                 <a href="#summary" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Summary</a>
-                <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Technical Skills</a>
-                <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Professional Experience</a>
-                <a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Featured System</a>
-                <a href="#education" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Education & Certs</a>
+                <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Skills</a>
+                <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Experience</a>
+                <a href="#case-studies" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Case Studies</a>
+                <a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">TripSync</a>
+                <a href="#education" class="hover:text-brand-600 dark:hover:text-brand-500 transition-colors">Education</a>
             </nav>
 
             <div class="flex items-center gap-3">
@@ -80,7 +81,7 @@
                     <template data-x-if="darkMode"><i data-lucide="sun" class="w-5 h-5 text-amber-400"></i></template>
                 </button>
 
-                <button data-x-on:click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden p-2 text-slate-600 dark:text-slate-300">
+                <button data-x-on:click="mobileMenuOpen = !mobileMenuOpen" class="lg:hidden p-2 text-slate-600 dark:text-slate-300" aria-label="Toggle navigation menu" data-x-bind:aria-expanded="mobileMenuOpen">
                     <i data-lucide="menu" class="w-6 h-6" data-x-show="!mobileMenuOpen"></i>
                     <i data-lucide="x" class="w-6 h-6" data-x-show="mobileMenuOpen" data-x-cloak></i>
                 </button>
@@ -88,11 +89,12 @@
         </div>
 
         <!-- Mobile Nav Menu -->
-        <div data-x-show="mobileMenuOpen" data-x-cloak class="md:hidden glass border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-center text-sm font-medium">
+        <div data-x-show="mobileMenuOpen" data-x-cloak class="lg:hidden glass border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-center text-sm font-medium">
             <a data-x-on:click="mobileMenuOpen = false" href="#summary" class="block py-2">Summary</a>
             <a data-x-on:click="mobileMenuOpen = false" href="#skills" class="block py-2">Technical Skills</a>
             <a data-x-on:click="mobileMenuOpen = false" href="#experience" class="block py-2">Professional Experience</a>
-            <a data-x-on:click="mobileMenuOpen = false" href="#projects" class="block py-2">Featured System</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#case-studies" class="block py-2">Engineering Case Studies</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#projects" class="block py-2">TripSync</a>
             <a data-x-on:click="mobileMenuOpen = false" href="#education" class="block py-2">Education & Certs</a>
         </div>
     </header>
@@ -112,7 +114,7 @@
                         Java 21 | Spring Boot 3.x | Microservices | Kafka | Apollo GraphQL
                     </p>
                     <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed max-w-3xl">
-                        Backend Engineer with 6+ years of experience building enterprise APIs and distributed systems across airline, financial-services, telecom, and startup environments. Specialized in Java 21, Spring Boot 3.x, Microservices, Kafka, GraphQL/Apollo Federation, PostgreSQL, AWS, and Kubernetes/OpenShift. Proven ownership of greenfield services, stateless aggregation/service orchestration, event-driven architecture, API security, CI/CD quality gates, production observability, and high-impact incident resolution.
+                        Backend Engineer with 6+ years of international experience building enterprise APIs and distributed systems across airline, financial-services, telecom, and startup environments. Specialized in Java 21, Spring Boot 3.x, Microservices, Kafka, GraphQL/Apollo Federation, PostgreSQL, AWS, and Kubernetes/OpenShift. Proven ownership of greenfield services, stateless aggregation/service orchestration, event-driven architecture, API security, CI/CD quality gates, production observability, and high-impact incident resolution.
                     </p>
 
                     <!-- Contact Bar -->
@@ -369,6 +371,17 @@
                     </div>
                 </div>
 
+                <!-- Career Break -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-700 space-y-4">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-700 dark:text-slate-300">Career Break</h3>
+                            <div class="text-sm font-semibold text-slate-600 dark:text-slate-400">Work Authorization Transition &amp; Job Search</div>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">Sep 2024 – May 2025</span>
+                    </div>
+                </div>
+
                 <!-- Capgemini -->
                 <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-700 space-y-4">
                     <div class="flex flex-wrap items-baseline justify-between gap-2">
@@ -508,39 +521,156 @@
         </div>
     </section>
 
-    <!-- Featured System Project Section -->
-    <section id="projects" class="py-16 bg-slate-100/60 dark:bg-slate-900/40 border-t border-b border-slate-200 dark:border-slate-800">
+    <!-- Engineering Case Studies -->
+    <section id="case-studies" class="py-16 bg-slate-100/60 dark:bg-slate-900/40 border-t border-b border-slate-200 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div>
-                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Featured Architectural Project</h2>
-                <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Multi-agent AI planning system built with Google Gemini and serverless infrastructure.</p>
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Engineering Case Studies</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 max-w-3xl">A closer look at engineering problems, design choices, and outcomes. Client-related examples and all diagrams are sanitized conceptual illustrations, not representations of confidential infrastructure.</p>
             </div>
 
-            <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm max-w-4xl space-y-6">
-                <div class="flex flex-wrap items-center justify-between gap-4">
-                    <div class="flex items-center gap-3">
-                        <div class="p-3 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-500">
-                            <i data-lucide="bot" class="w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-bold text-slate-900 dark:text-white">LifePilot — AI Multi-Agent Personal Planner</h3>
-                            <span class="text-xs font-mono text-slate-500">Multi-Agent Planning Architecture</span>
-                        </div>
+            <div class="grid xl:grid-cols-2 gap-6">
+                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 01</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Federated API Platform</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Designing a stateless GraphQL orchestration service.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Federation · WebClient · API security · Resilience</p>
                     </div>
-                    <span class="px-3 py-1 bg-blue-500/10 text-blue-600 dark:text-blue-400 rounded-full text-xs font-semibold">Google Cloud Run</span>
-                </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Federated API orchestration — conceptual architecture</figcaption>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Client<br><span class="font-normal">GraphQL request</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Federation router<br><span class="font-normal">Composed schema</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Stateless subgraph<br><span class="font-normal">Auth + WebClient</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Domain services<br><span class="font-normal">Live data</span></div>
+                        </div>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Illustrative public architecture, not a representation of confidential client infrastructure.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Present a consistent API when a workflow needs data owned by multiple downstream services.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Use a federated subgraph to define the API boundary, validate scopes, and compose live domain data through Spring WebClient. The domain services remain responsible for their own data.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Stateless orchestration avoids a local copy of domain data and makes scaling simpler, while trading local persistence for runtime dependency on downstream availability and latency.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Bound connection pools and timeouts, surface downstream failures without hiding them, and protect the shared graph through schema conventions, authentication directives, and validation before composition.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered a greenfield federated subgraph integrating three downstream data services and supporting the required business operations.</dd></div>
+                    </dl>
+                </article>
 
-                <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-outside ml-4 leading-relaxed">
-                    <li>Built a multi-agent planning system using Google Gemini AI, embeddings/vector memory, and automated task routing.</li>
-                    <li>Developed a Streamlit UI and containerized the deployment using Docker and Google Cloud Run.</li>
-                </ul>
+                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 02</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Event-Driven Decisioning</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Building a reliable financial backend microservice.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Kafka · PostgreSQL · Spring Boot · Testing</p>
+                    </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Event processing — conceptual architecture</figcaption>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Event source<br><span class="font-normal">Business event</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Kafka<br><span class="font-normal">Topics + retries</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Decision service<br><span class="font-normal">Process + validate</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">PostgreSQL<br><span class="font-normal">Persist state</span></div>
+                        </div>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Illustrative flow; failed events can be retried and routed to a dead-letter topic for investigation.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Support financial decisioning while processing data and events reliably across service boundaries.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Build a Spring Boot service with REST interfaces, PostgreSQL persistence, and Kafka producers and consumers; use retry/backoff and dead-letter topics for failed events.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Event-driven communication decouples producers and consumers; durable state and explicit recovery paths make processing easier to inspect and operate.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Handle transient failures and duplicate delivery: idempotent producers reduce duplicate writes to Kafka, while consumer-side idempotency is still needed for repeated business events. Exercise integrations with WireMock, embedded PostgreSQL, contract checks, and smoke tests.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered the decisioning service and event workflows while maintaining 80%+ JUnit coverage.</dd></div>
+                    </dl>
+                </article>
 
-                <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 pt-2 border-t border-slate-100 dark:border-slate-800">
-                    <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded">Google Gemini AI</span>
-                    <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded">Vector Embeddings</span>
-                    <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded">Streamlit</span>
-                    <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded">Docker</span>
-                    <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 rounded">Google Cloud Run</span>
+                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 03</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Production Reliability</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Preventing API schema and integration failures.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">CI/CD · Observability · Root-cause analysis</p>
+                    </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Reliability feedback loop — conceptual architecture</figcaption>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">API change<br><span class="font-normal">Schema + code</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">CI quality gates<br><span class="font-normal">Validate + test</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Production<br><span class="font-normal">Logs + monitoring</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Investigation<br><span class="font-normal">Improve safeguards</span></div>
+                        </div>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Investigation findings feed back into validation and operational practices.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Schema changes, authentication issues, and slow integrations can affect multiple API consumers.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Combine schema validation safeguards and CI checks with application and router logs, monitoring, and documented deployment practices.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Checks catch some issues before release; observability provides evidence for failures that cannot be reproduced or predicted in advance.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Trace symptoms across API boundaries and distinguish schema, scope, and downstream failures. Use logs and monitoring to investigate root causes, then turn findings into preventive checks where practical.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Contributed schema safeguards, deployment and security improvements, and enhanced diagnostics for subgraph delays and gateway timeouts.</dd></div>
+                    </dl>
+                </article>
+
+                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 04</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">LifePilot</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Intelligent multi-agent planning system.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Gemini · Vector memory · Agent orchestration</p>
+                    </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Multi-agent planning — conceptual architecture</figcaption>
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Streamlit UI<br><span class="font-normal">Planning request</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Orchestration<br><span class="font-normal">Route tasks</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Agents + Gemini<br><span class="font-normal">Generate plans</span></div>
+                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">↔</span>
+                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Vector memory<br><span class="font-normal">Relevant context</span></div>
+                        </div>
+                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Conceptual responsibilities and data flow; deployment uses Docker and Google Cloud Run.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Help turn personal planning requests into manageable tasks using relevant context.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>A Streamlit interface captures requests, orchestration routes tasks to agents, Gemini supports plan generation, and embeddings/vector memory provide contextual retrieval. Agent responsibilities and flow above are illustrative.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Separating routing, planning, and memory makes responsibilities easier to reason about and lets retrieval provide context beyond a single prompt.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Routing and retrieval depend on the quality of available context; generated plans can be inaccurate. Memory relevance and privacy need care, and users should review the output.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Built a multi-agent planning system with automated task routing and a Streamlit UI, containerized for deployment on Google Cloud Run.</dd></div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Project -->
+    <section id="projects" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Flagship Project · In Progress</p>
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white mt-1">TripSync</h2>
+                <p class="text-lg font-semibold text-slate-700 dark:text-slate-300 mt-1">Intelligent Travel &amp; Distributed API Platform</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 max-w-3xl">An independently developed backend platform to demonstrate modern Java, microservices, GraphQL Federation, Kafka, security, and production engineering. Phase 1 is in progress; the later phases are planned.</p>
+            </div>
+
+            <div class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-6">
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Development Roadmap</h3>
+                <ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <li class="p-4 rounded-xl bg-brand-500/10 border border-brand-500"><span class="block text-xs font-bold uppercase text-brand-700 dark:text-brand-500">Phase 1 · In Progress</span><span class="block text-sm text-slate-700 dark:text-slate-300 mt-2">Java 21, Spring Boot, REST and PostgreSQL</span></li>
+                    <li class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800"><span class="block text-xs font-bold uppercase text-brand-700 dark:text-brand-500">Phase 2</span><span class="block text-sm text-slate-700 dark:text-slate-300 mt-2">Microservices, WebClient and resilience</span></li>
+                    <li class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800"><span class="block text-xs font-bold uppercase text-brand-700 dark:text-brand-500">Phase 3</span><span class="block text-sm text-slate-700 dark:text-slate-300 mt-2">Kafka, event-driven architecture and idempotency</span></li>
+                    <li class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800"><span class="block text-xs font-bold uppercase text-brand-700 dark:text-brand-500">Phase 4</span><span class="block text-sm text-slate-700 dark:text-slate-300 mt-2">GraphQL Federation and Apollo Router</span></li>
+                    <li class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800"><span class="block text-xs font-bold uppercase text-brand-700 dark:text-brand-500">Phase 5</span><span class="block text-sm text-slate-700 dark:text-slate-300 mt-2">Docker, observability, cloud deployment and AI integration</span></li>
+                </ol>
+                <div class="border-t border-slate-200 dark:border-slate-800 pt-5">
+                    <h4 class="font-bold text-slate-900 dark:text-white">Planned deliverables</h4>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 leading-relaxed">As each phase is completed, the goal is to publish its implementation on GitHub and update this portfolio. The finished demonstration is intended to include source code, architecture diagrams, API documentation, automated tests, reproducible performance benchmarks, and documented design decisions.</p>
                 </div>
             </div>
         </div>
@@ -586,7 +716,7 @@
     <footer class="py-12 bg-slate-900 text-slate-400 border-t border-slate-800 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
             <div class="font-mono text-slate-300 font-semibold text-sm">SARANYA GANESAN</div>
-            <p class="max-w-md mx-auto text-slate-500">Java Backend Engineer building cloud-native microservices, Apollo GraphQL services, and event-driven architectures.</p>
+            <p class="max-w-md mx-auto text-slate-500">Backend &amp; Platform API Engineer building cloud-native microservices, federated APIs, and event-driven systems.</p>
             <div class="pt-4 text-slate-600">© 2026 Saranya Ganesan. All rights reserved.</div>
         </div>
     </footer>

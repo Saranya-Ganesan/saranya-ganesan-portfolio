@@ -1,4 +1,4 @@
-# 🚀 Saranya Ganesan — Senior Java Backend Engineer Portfolio
+# 🚀 Saranya Ganesan — Backend & Platform API Engineer Portfolio
 
 Welcome to the source repository for my interactive single-file portfolio website. This repository showcases my enterprise backend experience across high-scale distributed systems, event-driven architectures, and federated API gateways in the airline, financial services, telecom, and startup domains.
 
@@ -16,21 +16,18 @@ Welcome to the source repository for my interactive single-file portfolio websit
 
 ---
 
-## 🌟 Featured System Architectures Highlighted
+## 🌟 Engineering Case Studies
 
-1. **Airline ReAccommodation Engine (American Airlines / Cognizant)**
-   - Greenfield stateless orchestration service built with **Java 21, Spring Boot, and Apollo Federation**.
-   - Handles **~418 RPM dual-region production traffic** with strict reactive `Spring WebClient` timeout controls.
-   - Reduced schema composition downtime by implementing automated pre-composition schema quality gates in CI/CD pipelines.
+- **Federated API Platform:** Stateless GraphQL orchestration, downstream integration, and schema governance.
+- **Event-Driven Decisioning:** Spring Boot, Kafka, PostgreSQL, retries, and testing.
+- **Production Reliability:** CI/CD safeguards, observability, and root-cause analysis.
+- **LifePilot:** Multi-agent planning with Gemini, vector memory, Streamlit, Docker, and Google Cloud Run.
 
-2. **Financial Collections Decisioning Engine (Discover Financial Services / Capgemini)**
-   - High-availability payment assistance microservice (`coll-pre-d`) using **Java 21, Spring Boot 3.1.2, and PostgreSQL**.
-   - Event-driven Kafka streams with `@RetryableTopic` backoff strategies, Avro payloads, and Dead-Letter Topics (DLQ).
-   - Upgraded framework legacy code from Spring Boot 2.x to 3.x (Jakarta EE) while sustaining **80%+ unit/integration test coverage**.
+The client-related examples and diagrams are sanitized conceptual illustrations, not representations of confidential infrastructure.
 
-3. **LifePilot — AI Multi-Agent Personal Planner**
-   - Multi-agent autonomous system built using **Google Gemini AI**, vector memory/embeddings, and dynamic task routing.
-   - Containerized with Docker and deployed serverless on **Google Cloud Run** with Streamlit UI integration.
+## 🧭 Planned Flagship Project
+
+**TripSync** is an independent travel and distributed API platform in progress. Phase 1 focuses on Java, Spring Boot, REST, and PostgreSQL; later phases covering microservices and resilience, Kafka, GraphQL Federation, and cloud deployment with observability and AI integration are planned. Source code, documentation, tests, benchmarks, and design decisions are planned deliverables, not completed artifacts.
 
 ---
 
@@ -38,5 +35,6 @@ Welcome to the source repository for my interactive single-file portfolio websit
 
 ```text
 .
-├── index.html        # Complete standalone interactive portfolio page (HTML5, Tailwind CSS, Alpine.js)
-└── README.md         # Repository overview and setup documentation
+├── index.html                   # Interactive portfolio (HTML5, Tailwind CSS, Alpine.js)
+├── Saranya_Ganesan_Resume.pdf   # Downloadable resume
+└── README.md                    # Repository overview
