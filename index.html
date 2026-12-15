@@ -52,6 +52,74 @@
             background: rgba(15, 23, 42, 0.85);
             backdrop-filter: blur(12px);
         }
+        .dark [class~="text-slate-400"],
+        .dark [class~="text-slate-500"],
+        .dark [class~="dark:text-slate-400"],
+        .dark [class~="dark:text-slate-500"] {
+            color: #cbd5e1;
+        }
+        .architecture-diagram .diagram-connector {
+            stroke: #64748b;
+        }
+        .architecture-diagram .diagram-arrow-fill {
+            fill: #64748b;
+        }
+        .architecture-diagram .diagram-node rect {
+            fill: #ffffff;
+            stroke: #94a3b8;
+            stroke-width: 2;
+        }
+        .architecture-diagram .diagram-label {
+            fill: #0f172a;
+            font-size: 15px;
+            font-weight: 700;
+        }
+        .architecture-diagram .diagram-detail {
+            fill: #334155;
+            font-size: 12px;
+        }
+        .architecture-diagram .diagram-crosscut {
+            fill: #f1f5f9;
+            stroke: #64748b;
+            stroke-dasharray: 6 4;
+            stroke-width: 1.5;
+        }
+        .architecture-diagram .diagram-crosscut-label {
+            fill: #334155;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .architecture-diagram .diagram-shared {
+            stroke: #64748b;
+            stroke-dasharray: 6 5;
+            stroke-width: 1.5;
+        }
+        .dark .architecture-diagram .diagram-connector {
+            stroke: #67e8f9;
+        }
+        .dark .architecture-diagram .diagram-arrow-fill {
+            fill: #67e8f9;
+        }
+        .dark .architecture-diagram .diagram-node rect {
+            fill: #0f172a;
+            stroke: #475569;
+        }
+        .dark .architecture-diagram .diagram-label {
+            fill: #f1f5f9;
+        }
+        .dark .architecture-diagram .diagram-detail {
+            fill: #cbd5e1;
+        }
+        .dark .architecture-diagram .diagram-crosscut {
+            fill: #1e293b;
+            stroke: #67e8f9;
+        }
+        .dark .architecture-diagram .diagram-crosscut-label {
+            fill: #e2e8f0;
+        }
+        .dark .architecture-diagram .diagram-shared {
+            stroke: #67e8f9;
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased selection:bg-brand-500 selection:text-white">
@@ -113,12 +181,16 @@
                     <p class="text-xl font-semibold text-slate-700 dark:text-slate-300 font-mono">
                         Java 21 | Spring Boot 3.x | Microservices | Kafka | Apollo GraphQL
                     </p>
-                    <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed max-w-3xl">
-                        Backend Engineer with 6+ years of international experience building enterprise APIs and distributed systems across airline, financial-services, telecom, and startup environments. Specialized in Java 21, Spring Boot 3.x, Microservices, Kafka, GraphQL/Apollo Federation, PostgreSQL, AWS, and Kubernetes/OpenShift. Proven ownership of greenfield services, stateless aggregation/service orchestration, event-driven architecture, API security, CI/CD quality gates, production observability, and high-impact incident resolution.
+                    <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed max-w-3xl">
+                        Backend engineer with 6+ years of international experience building APIs and distributed systems. Specializes in Java, Spring Boot, GraphQL Federation, Kafka, and cloud-native platforms.
                     </p>
 
                     <!-- Contact Bar -->
                     <div class="flex flex-wrap items-center gap-4 pt-2 text-sm font-medium">
+                        <a href="#case-studies" class="px-4 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white transition-all flex items-center gap-2 shadow-sm">
+                            <i data-lucide="layers-3" class="w-4 h-4"></i>
+                            View Engineering Case Studies
+                        </a>
                         <button data-x-on:click="navigator.clipboard.writeText('saranyadeveloper95@gmail.com'); emailCopied = true; setTimeout(() => emailCopied = false, 2500)"
                                 class="px-4 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white transition-all flex items-center gap-2 shadow-sm">
                             <i data-lucide="mail" class="w-4 h-4"></i>
@@ -292,6 +364,125 @@
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Instana / Kibana</span>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering Case Studies -->
+    <section id="case-studies" class="py-16 bg-slate-100/60 dark:bg-slate-900/40 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Engineering Case Studies</h2>
+                <p class="text-slate-600 dark:text-slate-300 text-sm mt-2 max-w-3xl">Engineering problems, design choices, and outcomes. Client examples and diagrams are sanitized conceptual illustrations, not representations of confidential infrastructure.</p>
+            </div>
+            <div class="grid xl:grid-cols-2 gap-6">
+                <article class="min-w-0 p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-400">Case Study 01</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Federated API Platform</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Designing a stateless GraphQL orchestration service.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Federation · WebClient · API security · Resilience</p>
+                    </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70 overflow-x-auto">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-3">Federated API orchestration — conceptual architecture</figcaption>
+                        <svg class="architecture-diagram w-full h-auto min-w-[560px]" viewBox="0 0 720 370" role="img" aria-labelledby="federation-title federation-desc">
+                            <title id="federation-title">Conceptual federated API architecture</title>
+                            <desc id="federation-desc">A client calls Apollo Router, which routes to a stateless Spring Boot orchestration subgraph. The subgraph calls traveler, booking, and flight APIs. Authentication, resilience, and observability apply across the integration.</desc>
+                            <defs><marker id="federation-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" class="diagram-arrow-fill"/></marker></defs>
+                            <g fill="none" stroke-width="3" marker-end="url(#federation-arrow)">
+                                <path d="M360 55 V86" class="diagram-connector"/>
+                                <path d="M360 135 V166" class="diagram-connector"/>
+                                <path d="M360 218 V252 H128 V282" class="diagram-connector"/>
+                                <path d="M360 252 V282" class="diagram-connector"/>
+                                <path d="M360 252 H592 V282" class="diagram-connector"/>
+                            </g>
+                            <g class="diagram-node">
+                                <rect x="250" y="12" width="220" height="44" rx="12"/><text x="360" y="40" text-anchor="middle" class="diagram-label">Client</text>
+                                <rect x="230" y="86" width="260" height="50" rx="12"/><text x="360" y="117" text-anchor="middle" class="diagram-label">Apollo Router · composed graph</text>
+                                <rect x="190" y="166" width="340" height="52" rx="12"/><text x="360" y="189" text-anchor="middle" class="diagram-label">Stateless Spring Boot subgraph</text><text x="360" y="207" text-anchor="middle" class="diagram-detail">GraphQL boundary · WebClient orchestration</text>
+                                <rect x="28" y="282" width="200" height="52" rx="12"/><text x="128" y="305" text-anchor="middle" class="diagram-label">Traveler API</text><text x="128" y="323" text-anchor="middle" class="diagram-detail">Traveler domain</text>
+                                <rect x="260" y="282" width="200" height="52" rx="12"/><text x="360" y="305" text-anchor="middle" class="diagram-label">Booking API</text><text x="360" y="323" text-anchor="middle" class="diagram-detail">Reservation domain</text>
+                                <rect x="492" y="282" width="200" height="52" rx="12"/><text x="592" y="305" text-anchor="middle" class="diagram-label">Flight API</text><text x="592" y="323" text-anchor="middle" class="diagram-detail">Flight domain</text>
+                            </g>
+                            <rect x="110" y="344" width="500" height="24" rx="8" class="diagram-crosscut"/><text x="360" y="361" text-anchor="middle" class="diagram-crosscut-label">Cross-cutting: authentication · timeouts · resilience · observability</text>
+                        </svg>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-3">Illustrative public architecture, not a representation of confidential client infrastructure.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Present a consistent API when a workflow needs data owned by multiple downstream services.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>A federated subgraph validates scopes and composes live domain data through Spring WebClient, while each domain API retains ownership of its data.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Stateless orchestration avoids copying domain data and scales independently, at the cost of runtime dependency on downstream availability and latency.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Bound connection pools and timeouts, surface downstream failures, and protect the shared graph with schema conventions, authentication directives, and pre-composition validation.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered a greenfield federated subgraph integrating three downstream data services.</dd></div>
+                    </dl>
+                </article>
+                <article class="min-w-0 p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div><p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-400">Case Study 02</p><h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Event-Driven Decisioning</h3><p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Building a reliable financial backend microservice.</p><p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Kafka · PostgreSQL · Spring Boot · Testing</p></div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70"><figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-3">Event processing — conceptual architecture</figcaption><div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200"><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Event source<br><span class="font-normal text-slate-600 dark:text-slate-300">Business event</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Kafka<br><span class="font-normal text-slate-600 dark:text-slate-300">Topics + retries</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Decision service<br><span class="font-normal text-slate-600 dark:text-slate-300">Process + validate</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">PostgreSQL<br><span class="font-normal text-slate-600 dark:text-slate-300">Persist state</span></div></div><p class="text-xs text-slate-600 dark:text-slate-300 mt-3">Illustrative flow; failed events can be retried and routed to a dead-letter topic for investigation.</p></figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"><div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Process financial decisioning data and events reliably across service boundaries.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Spring Boot APIs, PostgreSQL persistence, and Kafka producers and consumers with retry/backoff and dead-letter topics.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Event-driven communication decouples producers and consumers; durable state and explicit recovery paths are easier to inspect.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Handle transient failures and duplicate delivery. Idempotent producers help prevent duplicate Kafka writes; consumers still need business-level deduplication. Test integrations with WireMock, embedded PostgreSQL, contract checks, and smoke tests.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered decisioning and event workflows while maintaining 80%+ JUnit coverage.</dd></div></dl>
+                </article>
+                <article class="min-w-0 p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div><p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-400">Case Study 03</p><h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Production Reliability</h3><p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Preventing API schema and integration failures.</p><p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">CI/CD · Observability · Root-cause analysis</p></div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70"><figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-3">Reliability feedback loop — conceptual architecture</figcaption><div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200"><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">API change<br><span class="font-normal text-slate-600 dark:text-slate-300">Schema + code</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">CI quality gates<br><span class="font-normal text-slate-600 dark:text-slate-300">Validate + test</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Production<br><span class="font-normal text-slate-600 dark:text-slate-300">Logs + monitoring</span></div><span aria-hidden="true" class="text-brand-600 dark:text-cyan-300 rotate-90 sm:rotate-0">→</span><div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Investigation<br><span class="font-normal text-slate-600 dark:text-slate-300">Improve safeguards</span></div></div><p class="text-xs text-slate-600 dark:text-slate-300 mt-3">Investigation findings feed back into validation and operational practices.</p></figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"><div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Schema changes, authentication issues, and slow integrations can affect multiple API consumers.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Combine schema validation and CI checks with application/router logs, monitoring, and documented deployment practices.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Pre-release checks catch known issues; observability supplies evidence for unexpected failures.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Trace symptoms across API boundaries and distinguish schema, scope, and downstream failures; turn root-cause findings into preventive checks.</dd></div><div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Contributed schema safeguards, deployment and security improvements, and diagnostics for subgraph delays and gateway timeouts.</dd></div></dl>
+                </article>
+                <article class="min-w-0 p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-400">Case Study 04</p>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">LifePilot — Your Intelligent Planner</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">A multi-agent AI planner for meals, shopping lists, and travel itineraries.</p>
+                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Python · Streamlit · Gemini · Intent routing · Vector memory · Cloud Run</p>
+                    </div>
+                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70 overflow-x-auto">
+                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-200 mb-3">LifePilot request orchestration — architecture from the project</figcaption>
+                        <svg class="architecture-diagram w-full h-auto min-w-[780px]" viewBox="0 0 980 475" role="img" aria-labelledby="lifepilot-title lifepilot-desc">
+                            <title id="lifepilot-title">LifePilot multi-agent architecture</title>
+                            <desc id="lifepilot-desc">A Streamlit interface sends user requests to a rule-based orchestrator. The orchestrator routes them to meal, shopping, and travel agents. A session-scoped vector memory and Gemini services provide context, preferences, embeddings, and text generation. Shopping may consume a meal plan. Results return to the Streamlit tabs and PDF downloads. Docker deploys the app to Google Cloud Run.</desc>
+                            <defs><marker id="lifepilot-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" class="diagram-arrow-fill"/></marker></defs>
+                            <g fill="none" stroke-width="2.5" marker-end="url(#lifepilot-arrow)">
+                                <path d="M490 60 V88" class="diagram-connector"/>
+                                <path d="M490 140 V166" class="diagram-connector"/>
+                                <path d="M490 224 V249 H390 V273" class="diagram-connector"/>
+                                <path d="M490 249 V273" class="diagram-connector"/>
+                                <path d="M490 249 H830 V273" class="diagram-connector"/>
+                                <path d="M490 195 H300 V322 H265" class="diagram-connector" marker-start="url(#lifepilot-arrow)"/>
+                                <path d="M390 350 V380 H610 V402" class="diagram-connector"/>
+                                <path d="M610 350 V402" class="diagram-connector"/>
+                                <path d="M830 350 V380 H610" class="diagram-connector"/>
+                            </g>
+                            <path d="M490 312 H510" class="diagram-connector"/>
+                            <text x="500" y="365" text-anchor="middle" class="diagram-detail">meal plan when requested</text>
+                            <g class="diagram-node">
+                                <rect x="370" y="14" width="240" height="46" rx="12"/><text x="490" y="42" text-anchor="middle" class="diagram-label">User request</text>
+                                <rect x="350" y="88" width="280" height="52" rx="12"/><text x="490" y="110" text-anchor="middle" class="diagram-label">Streamlit interface</text><text x="490" y="129" text-anchor="middle" class="diagram-detail">Request form · results · PDF downloads</text>
+                                <rect x="340" y="166" width="300" height="58" rx="12"/><text x="490" y="190" text-anchor="middle" class="diagram-label">Orchestrator</text><text x="490" y="210" text-anchor="middle" class="diagram-detail">Rule-based intent detection · agent coordination</text>
+                                <rect x="20" y="270" width="245" height="104" rx="12"/><text x="142" y="295" text-anchor="middle" class="diagram-label">Session-scoped memory</text><text x="142" y="317" text-anchor="middle" class="diagram-detail">Query embeddings · top-5 retrieval</text><text x="142" y="339" text-anchor="middle" class="diagram-detail">Preference extraction · resettable</text><text x="142" y="360" text-anchor="middle" class="diagram-detail">In-memory; not durable storage</text>
+                                <rect x="290" y="273" width="200" height="77" rx="12"/><text x="390" y="299" text-anchor="middle" class="diagram-label">Meal planner</text><text x="390" y="321" text-anchor="middle" class="diagram-detail">Plan · dietary validation</text><text x="390" y="339" text-anchor="middle" class="diagram-detail">Gemini generation</text>
+                                <rect x="510" y="273" width="200" height="77" rx="12"/><text x="610" y="299" text-anchor="middle" class="diagram-label">Shopping agent</text><text x="610" y="321" text-anchor="middle" class="diagram-detail">Meal-plan ingredients</text><text x="610" y="339" text-anchor="middle" class="diagram-detail">JSON list · max 30 items</text>
+                                <rect x="730" y="273" width="200" height="77" rx="12"/><text x="830" y="299" text-anchor="middle" class="diagram-label">Travel agent</text><text x="830" y="321" text-anchor="middle" class="diagram-detail">Intent-based itinerary</text><text x="830" y="339" text-anchor="middle" class="diagram-detail">Gemini generation</text>
+                                <rect x="360" y="402" width="500" height="54" rx="12"/><text x="610" y="425" text-anchor="middle" class="diagram-label">Collected planner results</text><text x="610" y="445" text-anchor="middle" class="diagram-detail">Streamlit tabs · meal, shopping and travel PDFs · run logs</text>
+                            </g>
+                            <path d="M22 463 H958" class="diagram-shared"/>
+                            <text x="490" y="472" text-anchor="middle" class="diagram-crosscut-label">Shared Google Gemini API: text generation · preference extraction · embeddings | Docker · Google Cloud Run</text>
+                        </svg>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-3">Reflects the published project structure; external model calls are shared by the agents and memory components.</p>
+                    </figure>
+                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Bring meal planning, grocery generation, and travel itinerary planning into one assistant that can use preferences from earlier requests.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>A Streamlit UI passes each prompt to a Python orchestrator. Rule-based intent detection selectively invokes meal, shopping, and travel agents. A session-scoped vector store retrieves up to five relevant queries; Gemini supports preference extraction, text generation, and embeddings. Shopping uses the meal plan when available, or creates one internally when shopping is requested alone. The shared Gemini client adds prompt caching, rate-limit backoff, and model fallbacks.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Specialized agents keep each planning task focused, while deterministic routing controls which tasks run. Session-local vector memory adds lightweight contextual retrieval without a separate database.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Keyword-based intent detection can miss ambiguous phrasing. Vector memory is in-memory and does not provide durable cross-session storage. Model output can vary; the meal validator checks for a limited set of non-vegetarian terms and may regenerate once, so it is not a guarantee of allergy safety. Shopping output falls back to raw text if JSON parsing fails.</dd></div>
+                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Built and deployed a Dockerized Streamlit planner on Google Cloud Run with multi-intent agent routing, result tabs, PDF downloads, and execution logs.</dd></div>
+                    </dl>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://github.com/saranyaganesandeveloper/LifePilot-Capstone-Project" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+                            <i data-lucide="github" class="w-4 h-4"></i> View source
+                        </a>
+                        <a href="https://lifepilot-service-254077494572.us-central1.run.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+                            <i data-lucide="external-link" class="w-4 h-4"></i> Open live app
+                        </a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -517,134 +708,6 @@
                     </ul>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Engineering Case Studies -->
-    <section id="case-studies" class="py-16 bg-slate-100/60 dark:bg-slate-900/40 border-t border-b border-slate-200 dark:border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-            <div>
-                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Engineering Case Studies</h2>
-                <p class="text-slate-600 dark:text-slate-400 text-sm mt-2 max-w-3xl">A closer look at engineering problems, design choices, and outcomes. Client-related examples and all diagrams are sanitized conceptual illustrations, not representations of confidential infrastructure.</p>
-            </div>
-
-            <div class="grid xl:grid-cols-2 gap-6">
-                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 01</p>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Federated API Platform</h3>
-                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Designing a stateless GraphQL orchestration service.</p>
-                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Federation · WebClient · API security · Resilience</p>
-                    </div>
-                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
-                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Federated API orchestration — conceptual architecture</figcaption>
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Client<br><span class="font-normal">GraphQL request</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Federation router<br><span class="font-normal">Composed schema</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Stateless subgraph<br><span class="font-normal">Auth + WebClient</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Domain services<br><span class="font-normal">Live data</span></div>
-                        </div>
-                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Illustrative public architecture, not a representation of confidential client infrastructure.</p>
-                    </figure>
-                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Present a consistent API when a workflow needs data owned by multiple downstream services.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Use a federated subgraph to define the API boundary, validate scopes, and compose live domain data through Spring WebClient. The domain services remain responsible for their own data.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Stateless orchestration avoids a local copy of domain data and makes scaling simpler, while trading local persistence for runtime dependency on downstream availability and latency.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Bound connection pools and timeouts, surface downstream failures without hiding them, and protect the shared graph through schema conventions, authentication directives, and validation before composition.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered a greenfield federated subgraph integrating three downstream data services and supporting the required business operations.</dd></div>
-                    </dl>
-                </article>
-
-                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 02</p>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Event-Driven Decisioning</h3>
-                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Building a reliable financial backend microservice.</p>
-                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Kafka · PostgreSQL · Spring Boot · Testing</p>
-                    </div>
-                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
-                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Event processing — conceptual architecture</figcaption>
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Event source<br><span class="font-normal">Business event</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Kafka<br><span class="font-normal">Topics + retries</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Decision service<br><span class="font-normal">Process + validate</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">PostgreSQL<br><span class="font-normal">Persist state</span></div>
-                        </div>
-                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Illustrative flow; failed events can be retried and routed to a dead-letter topic for investigation.</p>
-                    </figure>
-                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Support financial decisioning while processing data and events reliably across service boundaries.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Build a Spring Boot service with REST interfaces, PostgreSQL persistence, and Kafka producers and consumers; use retry/backoff and dead-letter topics for failed events.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Event-driven communication decouples producers and consumers; durable state and explicit recovery paths make processing easier to inspect and operate.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Handle transient failures and duplicate delivery: idempotent producers reduce duplicate writes to Kafka, while consumer-side idempotency is still needed for repeated business events. Exercise integrations with WireMock, embedded PostgreSQL, contract checks, and smoke tests.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Delivered the decisioning service and event workflows while maintaining 80%+ JUnit coverage.</dd></div>
-                    </dl>
-                </article>
-
-                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 03</p>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">Production Reliability</h3>
-                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Preventing API schema and integration failures.</p>
-                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">CI/CD · Observability · Root-cause analysis</p>
-                    </div>
-                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
-                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Reliability feedback loop — conceptual architecture</figcaption>
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">API change<br><span class="font-normal">Schema + code</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">CI quality gates<br><span class="font-normal">Validate + test</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Production<br><span class="font-normal">Logs + monitoring</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Investigation<br><span class="font-normal">Improve safeguards</span></div>
-                        </div>
-                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Investigation findings feed back into validation and operational practices.</p>
-                    </figure>
-                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Schema changes, authentication issues, and slow integrations can affect multiple API consumers.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>Combine schema validation safeguards and CI checks with application and router logs, monitoring, and documented deployment practices.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Checks catch some issues before release; observability provides evidence for failures that cannot be reproduced or predicted in advance.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Trace symptoms across API boundaries and distinguish schema, scope, and downstream failures. Use logs and monitoring to investigate root causes, then turn findings into preventive checks where practical.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Contributed schema safeguards, deployment and security improvements, and enhanced diagnostics for subgraph delays and gateway timeouts.</dd></div>
-                    </dl>
-                </article>
-
-                <article class="p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-500">Case Study 04</p>
-                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-1">LifePilot</h3>
-                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Intelligent multi-agent planning system.</p>
-                        <p class="text-xs font-mono text-slate-700 dark:text-slate-300 mt-3">Gemini · Vector memory · Agent orchestration</p>
-                    </div>
-                    <figure class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70">
-                        <figcaption class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-3">Multi-agent planning — conceptual architecture</figcaption>
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 text-center text-xs font-medium text-slate-800 dark:text-slate-200">
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Streamlit UI<br><span class="font-normal">Planning request</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Orchestration<br><span class="font-normal">Route tasks</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">→</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Agents + Gemini<br><span class="font-normal">Generate plans</span></div>
-                            <span aria-hidden="true" class="text-brand-600 dark:text-brand-500 rotate-90 sm:rotate-0">↔</span>
-                            <div class="flex-1 rounded-lg bg-white dark:bg-slate-900 p-3">Vector memory<br><span class="font-normal">Relevant context</span></div>
-                        </div>
-                        <p class="text-xs text-slate-600 dark:text-slate-400 mt-3">Conceptual responsibilities and data flow; deployment uses Docker and Google Cloud Run.</p>
-                    </figure>
-                    <dl class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Problem</dt><dd>Help turn personal planning requests into manageable tasks using relevant context.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Design</dt><dd>A Streamlit interface captures requests, orchestration routes tasks to agents, Gemini supports plan generation, and embeddings/vector memory provide contextual retrieval. Agent responsibilities and flow above are illustrative.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Why this architecture?</dt><dd>Separating routing, planning, and memory makes responsibilities easier to reason about and lets retrieval provide context beyond a single prompt.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Challenges</dt><dd>Routing and retrieval depend on the quality of available context; generated plans can be inaccurate. Memory relevance and privacy need care, and users should review the output.</dd></div>
-                        <div><dt class="font-bold text-slate-900 dark:text-white">Outcome</dt><dd>Built a multi-agent planning system with automated task routing and a Streamlit UI, containerized for deployment on Google Cloud Run.</dd></div>
-                    </dl>
-                </article>
             </div>
         </div>
     </section>
