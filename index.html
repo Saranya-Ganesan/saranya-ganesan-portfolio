@@ -153,8 +153,8 @@
                         </div>
 
                         <div>
-                            <div class="text-2xl font-bold text-blue-600 dark:text-cyan-400 font-mono">&lt; 1 Business Day</div>
-                            <div class="text-xs text-slate-500">High-Impact Auth Incident RCA & SLA Resolution</div>
+                            <div class="text-2xl font-bold text-blue-600 dark:text-cyan-400 font-mono">25 Repositories</div>
+                            <div class="text-xs text-slate-500">EMU Migration Checklists Prepared</div>
                         </div>
                     </div>
                 </div>
@@ -176,7 +176,7 @@
                     <button @click="activeSkillTab = 'all'" :class="activeSkillTab === 'all' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">All</button>
                     <button @click="activeSkillTab = 'backend'" :class="activeSkillTab === 'backend' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Backend & Core</button>
                     <button @click="activeSkillTab = 'apis'" :class="activeSkillTab === 'apis' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">APIs & Architecture</button>
-                    <button @click="activeSkillTab = 'data'" :class="activeSkillTab === 'data' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Messaging & Data</button>
+                    <button @click="activeSkillTab = 'data'" :class="activeSkillTab === 'data' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Messaging & Data</button>
                     <button @click="activeSkillTab = 'cloud'" :class="activeSkillTab === 'cloud' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Cloud & DevOps</button>
                 </div>
             </div>
@@ -195,6 +195,7 @@
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Spring Data JPA/Hibernate</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Node.js</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Express.js</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Prisma</span>
                     </div>
                 </div>
 
@@ -221,6 +222,7 @@
                     <div class="flex flex-wrap gap-1.5 text-xs">
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Apache Kafka</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Kafka Connect</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">JSON</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Avro</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">PostgreSQL</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Liquibase</span>
@@ -238,6 +240,10 @@
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">AWS S3</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Kubernetes</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">OpenShift</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">K-PaaS</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Rancher</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Runway</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">CloudSmith</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Docker</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Helm</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Apigee</span>
@@ -253,8 +259,10 @@
                     <div class="flex flex-wrap gap-1.5 text-xs">
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">OAuth2 / JWT</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">IBM Cloud Secrets Manager</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Azure Vaults</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">GitHub Actions</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Trident CI/CD</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Vigil</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">JaCoCo</span>
                     </div>
                 </div>
@@ -267,7 +275,10 @@
                     <div class="flex flex-wrap gap-1.5 text-xs">
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">JUnit / Mockito</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">WireMock</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">H2</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Embedded PostgreSQL</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Contract Testing</span>
+                        <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Load Testing</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Apollo Studio</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Dynatrace / Mezmo</span>
                         <span class="px-2.5 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded font-mono">Instana / Kibana</span>
@@ -298,17 +309,17 @@
                     </div>
 
                     <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-outside ml-4 leading-relaxed">
-                        <li>Designed and built <strong>ReAccommodation (ReAccom)</strong> from scratch using Java 21, Spring Boot, and Apollo Federation; defined 3 queries + 1 mutation for IROP eligibility, reservation/disruption details, alternate-flight search, and passenger rebook/reissue.</li>
-                        <li>Engineered a stateless aggregation and service-orchestration layer with no local DB, composing live reservation, check-in, and flight data from distributed airline services through reactive <strong>Spring WebClient</strong>.</li>
-                        <li>Configured strict downstream HTTP controls including a 10-second response timeout, max 60 connections, 15-second pending-acquire timeout, and connection lifecycle limits for enterprise integrations.</li>
-                        <li>Supported observed production traffic of <strong>~418 requests/min</strong> across two regions (268 RPM + 150 RPM), utilizing Apollo Studio, Mezmo, and Dynatrace to investigate GraphQL operations and application performance.</li>
-                        <li>Prevented recurrence of a federation-wide schema failure by identifying a root-level authentication directive affecting composed subgraphs that caused ~2 days of blocked composition activity; implemented a pre-composition schema quality gate.</li>
-                        <li>Strengthened CI engineering controls with JaCoCo coverage, Java/Spring Boot standards, and GraphQL schema validation, automating synchronization of compliance checks into repository pipelines.</li>
-                        <li>Migrated 15+ application credentials from GitHub-managed secrets to IBM Cloud Secrets Manager; supported JWT/scope handling and service-to-service OAuth2 client-credentials authentication through Apigee.</li>
-                        <li>Resolved a high-impact production authentication incident within one business day by tracing expired-token failures through Router/coprocessor flows and identifying concatenated stale/current credentials.</li>
+                        <li>Built the <strong>ReAccommodation (ReAccom)</strong> GraphQL subgraph from the ground up using Java 21, Spring Boot, and Apollo Federation, delivering operations for IROP eligibility, reservation/disruption details, alternate-flight search, and passenger rebook/reissue.</li>
+                        <li>Integrated three downstream airline services for check-in, flight, and reservation information; designed a stateless orchestration layer with reactive <strong>Spring WebClient</strong> and no local database.</li>
+                        <li>Configured downstream connection management with a 10-second response timeout, 60-connection limit, and 15-second pending-acquire timeout.</li>
+                        <li>Implemented K-PaaS CI pipeline deployment and CloudSmith artifact publishing, working with Kubernetes, Rancher, Runway, and Azure Vaults.</li>
+                        <li>Defined GraphQL schema conventions, authentication directives, and scopes; introduced agentic development instructions for Java naming and subgraph standards.</li>
+                        <li>Remediated Nucleus vulnerability 5.4.2 by migrating secrets from GitHub to IBM Cloud Secrets Manager; supported Apigee authentication and OAuth2/JWT service-to-service access.</li>
+                        <li>Prepared repositories for Vigil scanning, resolved CI pipeline issues, documented deployments, and removed unused workflows. Configured Mezmo and Dynatrace and enhanced Router logs for delay and gateway-timeout diagnostics.</li>
+                        <li>Supported Router-to-K-PaaS connectivity, MCP query tools, persisted queries, supergraph onboarding, and production scope/authentication issue resolution; prepared EMU migration checklists for <strong>25 repositories</strong> and load-tested the Router cache-invalidation endpoint.</li>
                     </ul>
 
-                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-500">
+                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-700 dark:text-slate-300">
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Java 21</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Spring Boot</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Apollo Federation</span>
@@ -316,6 +327,13 @@
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">OAuth2/JWT</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Apigee</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">IBM Cloud Secrets Manager</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">K-PaaS</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Rancher</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Runway</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">CloudSmith</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Azure Vaults</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Vigil</span>
+                        <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">MCP</span>
                     </div>
                 </div>
 
@@ -332,10 +350,10 @@
                     <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-outside ml-4 leading-relaxed">
                         <li>Built backend capabilities for a work-order/property-restoration platform covering quotations, approvals, workforce/material assignment, job execution, and claims workflows with Liquibase database migrations.</li>
                         <li>Prototyped a document-management service using AWS S3 presigned URLs, Docker, and Kubernetes during architectural platform evaluation.</li>
-                        <li>Adapted to a redesigned Node.js/Express.js/Prisma stack and developed a work-order-scoped collaboration module for coordinators and field personnel featuring persistent message history and attachment sharing.</li>
+                        <li>Developed a work-order-scoped collaboration module using Node.js, Express.js, and Prisma, with membership-based access, participant management, persistent message history and attachment sharing.</li>
                     </ul>
 
-                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-500">
+                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-700 dark:text-slate-300">
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Node.js</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Express.js</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Prisma</span>
@@ -361,10 +379,11 @@
                         <li>Developed Apache Kafka producer/consumer workflows featuring <code>@RetryableTopic</code> backoff mechanisms, dead-letter topics (DLQ), idempotent producers, transactions, and consumer groups utilizing JSON/Avro payloads.</li>
                         <li>Maintained <strong>80%+ JUnit coverage</strong> and built acceptance test suites with WireMock, H2, embedded PostgreSQL, consumer-contract tests, and container smoke tests.</li>
                         <li>Upgraded backend APIs from Spring Boot 2.x to 3.1.2 on Java 21, executing the migration from <code>javax.*</code> to <code>jakarta.*</code> and resolving framework dependency compatibility.</li>
-                        <li>Refactored Trident CI/CD pipelines and Helm configurations for PCF-to-OpenShift modernization, onboarding HashiCorp Vault and supporting blue-green deployment readiness.</li>
+                        <li>Contributed to PCF-to-OpenShift modernization through Trident CI/CD and Helm updates, Vault onboarding, and smoke tests; supported Multi-AZ, blue-green readiness, and Instana/Kibana observability.</li>
+                        <li>Worked within the Discover Collections and platform API environment, including Segmentation/Decisioning capabilities and data flows involving mainframe, IRIS, and MariaDB.</li>
                     </ul>
 
-                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-500">
+                    <div class="pt-2 flex flex-wrap gap-1.5 text-xs font-mono text-slate-700 dark:text-slate-300">
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Java 21</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">Spring Boot 3.1.2</span>
                         <span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded">PostgreSQL</span>
@@ -453,6 +472,17 @@
         </li>
     </ul>
 </div>
+                <!-- Career Break -->
+                <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-700 space-y-4">
+                    <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-700 dark:text-slate-300">Career Break</h3>
+                            <div class="text-sm font-semibold text-slate-600 dark:text-slate-400">Family Care</div>
+                        </div>
+                        <span class="text-xs font-mono px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 rounded-full">Jun 2018 – May 2021</span>
+                    </div>
+                </div>
+
                 <!-- IVTL Infoview -->
                 <div class="relative pl-6 border-l-2 border-slate-300 dark:border-slate-700 space-y-4">
                     <div class="flex flex-wrap items-baseline justify-between gap-2">
@@ -477,7 +507,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div>
                 <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Featured Architectural Project</h2>
-                <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Autonomous multi-agent AI system built with Google Gemini and serverless infrastructure.</p>
+                <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Multi-agent AI planning system built with Google Gemini and serverless infrastructure.</p>
             </div>
 
             <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm max-w-4xl space-y-6">
@@ -488,15 +518,15 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold text-slate-900 dark:text-white">LifePilot — AI Multi-Agent Personal Planner</h3>
-                            <span class="text-xs font-mono text-slate-500">Autonomous Execution Architecture</span>
+                            <span class="text-xs font-mono text-slate-500">Multi-Agent Planning Architecture</span>
                         </div>
                     </div>
                     <span class="px-3 py-1 bg-blue-500/10 text-blue-600 dark:text-blue-400 rounded-full text-xs font-semibold">Google Cloud Run</span>
                 </div>
 
                 <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 list-disc list-outside ml-4 leading-relaxed">
-                    <li>Architected a multi-agent personal planning platform powered by Google Gemini AI, leveraging embedding models and vector memory for dynamic task routing and contextual execution.</li>
-                    <li>Developed an interactive Streamlit frontend UI and packaged the solution into lightweight Docker containers for serverless auto-scaling deployment on Google Cloud Run.</li>
+                    <li>Built a multi-agent planning system using Google Gemini AI, embeddings/vector memory, and automated task routing.</li>
+                    <li>Developed a Streamlit UI and containerized the deployment using Docker and Google Cloud Run.</li>
                 </ul>
 
                 <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-500 pt-2 border-t border-slate-100 dark:border-slate-800">
@@ -550,7 +580,7 @@
     <footer class="py-12 bg-slate-900 text-slate-400 border-t border-slate-800 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
             <div class="font-mono text-slate-300 font-semibold text-sm">SARANYA GANESAN</div>
-            <p class="max-w-md mx-auto text-slate-500">Senior Java Backend Engineer specializing in cloud-native microservices, Apollo GraphQL, and event-driven architectures.</p>
+            <p class="max-w-md mx-auto text-slate-500">Java Backend Engineer building cloud-native microservices, Apollo GraphQL services, and event-driven architectures.</p>
             <div class="pt-4 text-slate-600">© 2026 Saranya Ganesan. All rights reserved.</div>
         </div>
     </footer>
