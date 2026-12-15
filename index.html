@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" x-data="{ 
+<html lang="en" data-x-data="{
     darkMode: true, 
     activeSkillTab: 'all', 
     emailCopied: false, 
     mobileMenuOpen: false 
-}" :class="{ 'dark': darkMode }">
+}" data-x-bind:class="{ 'dark': darkMode }" xmlns:data-x-bind="http://www.w3.org/1999/xhtml"
+      xmlns:data-x-on="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,9 +35,14 @@
     </script>
     <!-- Lucide Icons & Alpine.js -->
     <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        document.addEventListener('alpine:init', () => {
+            Alpine.prefix('data-x-');
+        });
+    </script>
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <style>
-        [x-cloak] { display: none !important; }
+        [data-x-cloak] { display: none !important; }
         html { scroll-behavior: smooth; }
         .glass {
             background: rgba(255, 255, 255, 0.85);
@@ -69,25 +75,25 @@
 
             <div class="flex items-center gap-3">
                 <!-- Theme Toggle Button -->
-                <button @click="darkMode = !darkMode" class="p-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:scale-105 transition-transform" aria-label="Toggle Theme">
-                    <template x-if="!darkMode"><i data-lucide="moon" class="w-5 h-5"></i></template>
-                    <template x-if="darkMode"><i data-lucide="sun" class="w-5 h-5 text-amber-400"></i></template>
+                <button data-x-on:click="darkMode = !darkMode" class="p-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:scale-105 transition-transform" aria-label="Toggle Theme">
+                    <template data-x-if="!darkMode"><i data-lucide="moon" class="w-5 h-5"></i></template>
+                    <template data-x-if="darkMode"><i data-lucide="sun" class="w-5 h-5 text-amber-400"></i></template>
                 </button>
 
-                <button @click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden p-2 text-slate-600 dark:text-slate-300">
-                    <i data-lucide="menu" class="w-6 h-6" x-show="!mobileMenuOpen"></i>
-                    <i data-lucide="x" class="w-6 h-6" x-show="mobileMenuOpen" x-cloak></i>
+                <button data-x-on:click="mobileMenuOpen = !mobileMenuOpen" class="md:hidden p-2 text-slate-600 dark:text-slate-300">
+                    <i data-lucide="menu" class="w-6 h-6" data-x-show="!mobileMenuOpen"></i>
+                    <i data-lucide="x" class="w-6 h-6" data-x-show="mobileMenuOpen" data-x-cloak></i>
                 </button>
             </div>
         </div>
 
         <!-- Mobile Nav Menu -->
-        <div x-show="mobileMenuOpen" x-cloak class="md:hidden glass border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-center text-sm font-medium">
-            <a @click="mobileMenuOpen = false" href="#summary" class="block py-2">Summary</a>
-            <a @click="mobileMenuOpen = false" href="#skills" class="block py-2">Technical Skills</a>
-            <a @click="mobileMenuOpen = false" href="#experience" class="block py-2">Professional Experience</a>
-            <a @click="mobileMenuOpen = false" href="#projects" class="block py-2">Featured System</a>
-            <a @click="mobileMenuOpen = false" href="#education" class="block py-2">Education & Certs</a>
+        <div data-x-show="mobileMenuOpen" data-x-cloak class="md:hidden glass border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2 text-center text-sm font-medium">
+            <a data-x-on:click="mobileMenuOpen = false" href="#summary" class="block py-2">Summary</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#skills" class="block py-2">Technical Skills</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#experience" class="block py-2">Professional Experience</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#projects" class="block py-2">Featured System</a>
+            <a data-x-on:click="mobileMenuOpen = false" href="#education" class="block py-2">Education & Certs</a>
         </div>
     </header>
 
@@ -111,10 +117,10 @@
 
                     <!-- Contact Bar -->
                     <div class="flex flex-wrap items-center gap-4 pt-2 text-sm font-medium">
-                        <button @click="navigator.clipboard.writeText('saranyadeveloper95@gmail.com'); emailCopied = true; setTimeout(() => emailCopied = false, 2500)" 
+                        <button data-x-on:click="navigator.clipboard.writeText('saranyadeveloper95@gmail.com'); emailCopied = true; setTimeout(() => emailCopied = false, 2500)"
                                 class="px-4 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white transition-all flex items-center gap-2 shadow-sm">
                             <i data-lucide="mail" class="w-4 h-4"></i>
-                            <span x-text="emailCopied ? 'Email Copied!' : 'saranyadeveloper95@gmail.com'"></span>
+                            <span data-x-text="emailCopied ? 'Email Copied!' : 'saranyadeveloper95@gmail.com'"></span>
                         </button>
 
                         <a href="https://linkedin.com/in/saranya-ganesan-texas" target="_blank" class="px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all flex items-center gap-2">
@@ -173,17 +179,17 @@
 
                 <!-- Filter Pills -->
                 <div class="flex flex-wrap gap-2 text-xs font-medium">
-                    <button @click="activeSkillTab = 'all'" :class="activeSkillTab === 'all' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">All</button>
-                    <button @click="activeSkillTab = 'backend'" :class="activeSkillTab === 'backend' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Backend & Core</button>
-                    <button @click="activeSkillTab = 'apis'" :class="activeSkillTab === 'apis' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">APIs & Architecture</button>
-                    <button @click="activeSkillTab = 'data'" :class="activeSkillTab === 'data' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Messaging & Data</button>
-                    <button @click="activeSkillTab = 'cloud'" :class="activeSkillTab === 'cloud' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Cloud & DevOps</button>
+                    <button data-x-on:click="activeSkillTab = 'all'" data-x-bind:class="activeSkillTab === 'all' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">All</button>
+                    <button data-x-on:click="activeSkillTab = 'backend'" data-x-bind:class="activeSkillTab === 'backend' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Backend & Core</button>
+                    <button data-x-on:click="activeSkillTab = 'apis'" data-x-bind:class="activeSkillTab === 'apis' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">APIs & Architecture</button>
+                    <button data-x-on:click="activeSkillTab = 'data'" data-x-bind:class="activeSkillTab === 'data' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Messaging & Data</button>
+                    <button data-x-on:click="activeSkillTab = 'cloud'" data-x-bind:class="activeSkillTab === 'cloud' ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900' : 'bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700'" class="px-3 py-1.5 rounded-lg transition-colors">Cloud & DevOps</button>
                 </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Backend -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'backend'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'backend'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="code" class="w-5 h-5 text-brand-600"></i> Backend
                     </div>
@@ -200,7 +206,7 @@
                 </div>
 
                 <!-- APIs & Architecture -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'apis'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'apis'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="layers" class="w-5 h-5 text-blue-600"></i> Architecture & APIs
                     </div>
@@ -215,7 +221,7 @@
                 </div>
 
                 <!-- Messaging & Data -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'data'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'data'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="database" class="w-5 h-5 text-amber-600"></i> Messaging & Data
                     </div>
@@ -232,7 +238,7 @@
                 </div>
 
                 <!-- Cloud & Platform -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'cloud'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'cloud'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="cloud" class="w-5 h-5 text-cyan-600"></i> Cloud & Platform
                     </div>
@@ -252,7 +258,7 @@
                 </div>
 
                 <!-- Security & Delivery -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'cloud'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'cloud'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="shield-check" class="w-5 h-5 text-emerald-600"></i> Security & Delivery
                     </div>
@@ -268,7 +274,7 @@
                 </div>
 
                 <!-- Testing & Observability -->
-                <div x-show="activeSkillTab === 'all' || activeSkillTab === 'apis'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
+                <div data-x-show="activeSkillTab === 'all' || activeSkillTab === 'apis'" class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3 shadow-sm">
                     <div class="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
                         <i data-lucide="activity" class="w-5 h-5 text-rose-600"></i> Testing & Observability
                     </div>
